@@ -85,7 +85,7 @@ export const ESG = () => {
               <Card
                 key={i}
                 className={cn(
-                  "border border-border bg-card",
+                  "border border-primary/30 bg-primary/5",
                   "hover:shadow-[0_0_20px_rgba(16,185,129,0.3)]",
                   "transition-all duration-300 group",
                   "p-4 sm:p-5 md:p-6 lg:p-7 xl:p-8 justify-center h-full",
@@ -101,13 +101,13 @@ export const ESG = () => {
                 >
                   <div
                     className={cn(
-                      "rounded-sm sm:rounded-lg md:rounded-xl bg-emerald-500/10",
+                      "rounded-sm sm:rounded-lg md:rounded-xl bg-primary/10",
                       "group-hover:bg-emerald-500/20 transition-colors",
                       "p-2 sm:p-3 md:p-4 w-fit",
-                      "border-1 border-emerald-500",
+                      "border-1 border-primary/30",
                     )}
                   >
-                    <CardIcon className="size-4 sm:size-5 md:size-6 lg:size-7 xl:size-8 text-emerald-500" />
+                    <CardIcon className="size-4 md:size-5 xl:size-6 text-primary" />
                   </div>
                   <CardTitle
                     className={cn(
@@ -120,7 +120,7 @@ export const ESG = () => {
                 </CardHeader>
                 <CardContent
                   className={cn(
-                    "text-muted-foreground p-0",
+                    "text-foreground/80 p-0",
                     "flex flex-col gap-2 md:gap-4",
                   )}
                 >
@@ -152,7 +152,7 @@ export const ESG = () => {
                 key={i}
                 value={deets.title}
                 className={cn(
-                  "border border-border bg-card",
+                  "border border-primary/30 bg-primary/5",
                   "rounded-lg sm:rounded-xl",
                   "hover:shadow-[0_0_20px_rgba(16,185,129,0.3)]",
                   "transition-all duration-300 group",
@@ -168,13 +168,13 @@ export const ESG = () => {
                 >
                   <div
                     className={cn(
-                      "rounded-sm sm:rounded-lg md:rounded-xl bg-emerald-500/10",
+                      "rounded-sm sm:rounded-lg md:rounded-xl bg-primary/10",
                       "group-hover:bg-emerald-500/20 transition-colors",
                       "p-3 md:p-4 w-fit",
-                      "border-1 border-emerald-500",
+                      "border-1 border-primary/30",
                     )}
                   >
-                    <CardIcon className="size-4 sm:size-5 md:size-6 lg:size-7 xl:size-8 text-emerald-500" />
+                    <CardIcon className="size-4 sm:size-5 md:size-6 lg:size-7 xl:size-8 text-primary" />
                   </div>
                   <h2
                     className={cn(
@@ -187,7 +187,7 @@ export const ESG = () => {
                 </AccordionTrigger>
                 <AccordionContent
                   className={cn(
-                    "text-muted-foreground p-0",
+                    "text-foreground/80 p-0",
                     "flex flex-col gap-2",
                   )}
                 >

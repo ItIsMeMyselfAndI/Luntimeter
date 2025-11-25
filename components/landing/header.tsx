@@ -36,10 +36,10 @@ export const Header = () => {
             "mx-auto mt-2 max-w-6xl px-4 transition-all duration-300 lg:px-8",
             isScrolled
               ? "bg-background/70 backdrop-blur-2xl border border-border rounded-2xl shadow-lg"
-              : "bg-transparent"
+              : "bg-transparent",
           )}
         >
-          <div className="relative flex flex-wrap items-center justify-between gap-6 py-3 lg:gap-0 lg:py-2">
+          <div className="relative flex flex-wrap items-center justify-between gap-6 py-3 lg:gap-0 lg:py-0">
             <div className="flex w-full justify-between lg:w-auto">
               <Link
                 href="/"
@@ -76,7 +76,7 @@ export const Header = () => {
 
             <div
               className="group-data-[state=active]:block lg:group-data-[state=active]:flex mb-6 hidden w-full flex-wrap items-center justify-end space-y-8 p-6 lg:m-0 lg:flex lg:w-fit backdrop-blur-xl  
-            rounded-2xl shadow-2xl shadow-emerald-500/10 lg:bg-transparent lg:backdrop-blur-none lg:border-none lg:shadow-none lg:rounded-none"
+            rounded-2xl shadow-2xl shadow-emerald-500/10 lg:bg-transparent lg:backdrop-blur-none lg:border-none bg lg:shadow-none lg:rounded-none"
             >
               <div className="lg:hidden">
                 <ul className="space-y-6 text-base">
@@ -100,7 +100,7 @@ export const Header = () => {
                   size="sm"
                   className={cn(
                     "border-emerald-500 text-emerald-500 hover:bg-emerald-500/10 hover:text-emerald-400 transition-colors duration-200",
-                    isScrolled && "lg:hidden"
+                    isScrolled && "lg:hidden",
                   )}
                 >
                   <Link href="/login">Login</Link>
@@ -110,7 +110,7 @@ export const Header = () => {
                   size="sm"
                   className={cn(
                     "bg-gradient-to-r from-emerald-500 via-green-500 to-lime-400 hover:from-emerald-600 hover:via-green-500 hover:to-lime-500 text-white font-semibold shadow-md transition-all duration-200 hover:shadow-[0_0_20px_rgba(52,211,153,0.4)] hover:scale-[1.03]",
-                    isScrolled ? "lg:inline-flex" : "hidden"
+                    isScrolled ? "lg:inline-flex" : "hidden",
                   )}
                 >
                   Get Started

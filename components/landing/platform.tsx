@@ -86,7 +86,7 @@ export const Platform = () => {
               >
                 <Card
                   className={cn(
-                    "border border-border bg-card",
+                    "border border-border bg-card/30",
                     "hover:shadow-[0_0_20px_rgba(16,185,129,0.3)]",
                     "transition-all duration-300 group",
                     "p-4 sm:p-5 md:p-6 lg:p-7 xl:p-8 justify-center h-full",
@@ -108,7 +108,7 @@ export const Platform = () => {
                         "border-1 border-emerald-500",
                       )}
                     >
-                      <CardIcon className="size-4 sm:size-5 md:size-6 lg:size-7 xl:size-8 text-emerald-500" />
+                      <CardIcon className="size-4 md:size-5 xl:size-6 text-emerald-500" />
                     </div>
                     <CardTitle
                       className={cn(

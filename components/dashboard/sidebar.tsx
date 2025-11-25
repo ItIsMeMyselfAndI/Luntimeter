@@ -19,7 +19,6 @@ import { useState } from "react";
 import { useCurrentRole } from "@/hooks/useCurrentRole";
 import { LogoNoTitle } from "../ui/logo-no-title";
 import { cn } from "@/lib/utils";
-import { AnimatePresence, motion } from "framer-motion";
 
 const navItems = [
   { href: "/dashboard", icon: Home, label: "Dashboard" },
