@@ -69,8 +69,8 @@ export const Platform = () => {
             "gap-4 lg:gap-6 xl:gap-8",
           )}
         >
-          {cardDetails.map((card, i) => {
-            const CardIcon: LucideIcon = card.icon;
+          {cardDetails.map((deets, i) => {
+            const CardIcon: LucideIcon = deets.icon;
             return (
               <motion.div
                 className={cn(
@@ -91,7 +91,6 @@ export const Platform = () => {
                     "transition-all duration-300 group",
                     "p-4 sm:p-5 md:p-6 lg:p-7 xl:p-8 justify-center h-full",
                     "space-y-2 md:space-y-4 lg:space-y-5 xl:space-y-6",
-                    "col-span-1",
                   )}
                 >
                   <CardHeader
@@ -103,9 +102,10 @@ export const Platform = () => {
                   >
                     <div
                       className={cn(
-                        "rounded-lg md:rounded-xl bg-emerald-500/10",
+                        "rounded-sm sm:rounded-lg md:rounded-xl bg-emerald-500/10",
                         "group-hover:bg-emerald-500/20 transition-colors",
-                        "p-3 md:p-4 w-fit",
+                        "p-2 sm:p-3 md:p-4 w-fit",
+                        "border-1 border-emerald-500",
                       )}
                     >
                       <CardIcon className="size-4 sm:size-5 md:size-6 lg:size-7 xl:size-8 text-emerald-500" />
@@ -116,7 +116,7 @@ export const Platform = () => {
                         "text-base sm:text-lg md:text-xl xl:text-2xl",
                       )}
                     >
-                      {card.title}
+                      {deets.title}
                     </CardTitle>
                   </CardHeader>
                   <CardContent className="p-0">
@@ -126,7 +126,7 @@ export const Platform = () => {
                         "text-sm md:text-base xl:text-lg",
                       )}
                     >
-                      {card.desc}
+                      {deets.desc}
                     </CardDescription>
                   </CardContent>
                 </Card>
