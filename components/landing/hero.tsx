@@ -3,6 +3,7 @@
 import { AnimatedGroup } from "@/components/ui/animated-group";
 import { Button } from "@/components/ui/button";
 import { GridMotion } from "@/components/ui/grid-motion";
+import { cn } from "@/lib/utils";
 import { type Variants } from "framer-motion";
 
 const transitionVariants: { item: Variants } = {
@@ -47,14 +48,25 @@ export const Hero = () => {
       <div className="relative pt-32 pb-20 sm:pt-40 sm:pb-32">
         <div className="mx-auto max-w-7xl px-6 text-center">
           <AnimatedGroup variants={{ item: transitionVariants.item }}>
-            <h1 className="text-5xl md:text-6xl xl:text-7xl font-bold leading-tight tracking-tight text-foreground">
+            <h1
+              className={cn(
+                "text-4xl sm:text-5xl md:text-6xl xl:text-7xl",
+                "font-bold leading-tight tracking-tight text-foreground",
+                "text-left sm:text-center",
+              )}
+            >
               Building Sustainably.{" "}
               <span className="block text-emerald-500 font-semibold">
                 Managing Intelligently.
               </span>
             </h1>
 
-            <p className="mx-auto mt-8 max-w-2xl text-lg text-muted-foreground leading-relaxed">
+            <p
+              className={cn(
+                "mx-auto mt-8 max-w-2xl text-lg text-muted-foreground leading-relaxed",
+                "text-left sm:text-center",
+              )}
+            >
               VerdePM transforms construction project management through
               data-driven ESG tracking — unifying environmental, social, and
               governance performance into one intelligent, transparent system.
@@ -71,7 +83,10 @@ export const Hero = () => {
               },
               item: transitionVariants.item,
             }}
-            className="mt-12 flex flex-col items-center justify-center gap-3 md:flex-row"
+            className={cn(
+              "mt-12 flex flex-col sm:items-center items-start justify-center",
+              "gap-3 md:flex-row",
+            )}
           >
             <Button
               size="lg"
