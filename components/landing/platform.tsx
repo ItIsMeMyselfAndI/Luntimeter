@@ -137,9 +137,12 @@ export const Platform = () => {
 
         <motion.div
           className={cn(
-            "bg-card border border-border",
-            "rounded-xl md:rounded-2xl shadow-inner backdrop-blur-sm",
-            "p-8 md:p-10 xl:p-12",
+            "rounded-lg sm:rounded-xl",
+            "border border-border bg-card/30",
+            "hover:shadow-[0_0_20px_rgba(16,185,129,0.3)]",
+            "transition-all duration-300 group",
+            "p-4 sm:p-5 md:p-6 lg:p-7 xl:p-8 justify-center h-full",
+            "space-y-2 md:space-y-4 lg:space-y-5 xl:space-y-6",
           )}
           initial={{ opacity: 0, scale: 0.97 }}
           whileInView={{ opacity: 1, scale: 1 }}

@@ -110,13 +110,13 @@ export const Features = () => {
                 >
                   <div
                     className={cn(
-                      "rounded-sm sm:rounded-lg md:rounded-xl bg-muted/20",
+                      "rounded-sm sm:rounded-lg md:rounded-xl bg-emerald-500/10",
                       "group-hover:bg-emerald-500/20 transition-colors",
                       "p-2 sm:p-3 md:p-4 w-fit",
-                      "border-1 border-primary/30",
+                      "border-1 border-emerald-500",
                     )}
                   >
-                    <CardIcon className="size-4 md:size-5 xl:size-6 text-primary" />
+                    <CardIcon className="size-4 md:size-5 xl:size-6 text-emerald-500" />
                   </div>
                   <CardTitle
                     className={cn(
